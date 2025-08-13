@@ -12,7 +12,7 @@ This page describes the directory structure of `results/`, which is created auto
 
 # `results/fcs_gx/`
 
-- **assembly**: Assembly after [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) cleaning (identical to `fcs_gx_clean/*.clean.fa`).
+- **assembly**: Assembly after [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) cleaning (identical to `results/fcs_gx_clean/*.clean.fa`).
 - **busco_genome**: [BUSCO](https://busco.ezlab.org/) results on cleaned assembly.
 - **fcs_gx_clean**: [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) contaminant removal output from [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
 - **fcs_gx_screen**: [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) contamination screening report from [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
