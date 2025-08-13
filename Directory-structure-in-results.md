@@ -8,7 +8,7 @@ This page describes the directory structure of `results/`, which is created auto
 - **busco_downloads**: [BUSCO](https://busco.ezlab.org/) lineage datasets.
 - **dfam**: [Dfam](https://www.dfam.org/) libraries for [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
 - **gxdb**: [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) contamination screening database.
-- **orthodb**: [OrthoDB protein sets for protein-hints in BRAKER3](https://bioinf.uni-greifswald.de/bioinf/partitioned_odb12/).
+- **orthodb**: [OrthoDB protein sets for BRAKER3](https://bioinf.uni-greifswald.de/bioinf/partitioned_odb12/).
 
 # `results/fcs_gx/`
 
