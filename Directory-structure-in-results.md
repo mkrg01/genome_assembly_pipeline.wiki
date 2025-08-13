@@ -1,3 +1,5 @@
+This page describes the directory structure of `results/`, which is created automatically when running the workflow.
+
 # `results/braker3/`
 - 
 
