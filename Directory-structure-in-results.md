@@ -46,8 +46,7 @@ This page describes the directory structure of `results/`, which is created auto
 
 # `results/repeatmodeler/`
 
-- **db**: [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler) database.
-- 
+- **RM_***: [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler) results.
 
 
 # `results/rnaseq_reads/`
