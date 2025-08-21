@@ -19,7 +19,7 @@ This page describes the directory structure of `results/`, which is created auto
 - **inspector**: [Inspector](https://github.com/Maggi-Chen/Inspector) results on cleaned assembly.
 - **lai**: [LTR Assembly Index (LAI)](https://doi.org/10.1093/nar/gky730) on cleaned assembly.
 - **merqury**: [Merqury](https://github.com/marbl/merqury) results on cleaned assembly.
-- **seqkit**: [Seqkit](https://bioinf.shenwei.me/seqkit/) statistics on cleaned assembly.
+- **seqkit**: [SeqKit](https://bioinf.shenwei.me/seqkit/) statistics on cleaned assembly.
 
 # `results/hifiasm/`
 
@@ -29,7 +29,7 @@ This page describes the directory structure of `results/`, which is created auto
 - **inspector**: [Inspector](https://github.com/Maggi-Chen/Inspector) results on [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
 - **lai**: [LTR Assembly Index (LAI)](https://doi.org/10.1093/nar/gky730) on [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
 - **merqury**: [Merqury](https://github.com/marbl/merqury) results on [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
-- **seqkit**: [Seqkit](https://bioinf.shenwei.me/seqkit/) statistics on [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
+- **seqkit**: [SeqKit](https://bioinf.shenwei.me/seqkit/) statistics on [Hifiasm](https://github.com/chhylp123/hifiasm) assembly.
 
 # `results/hifi_reads/`
 
