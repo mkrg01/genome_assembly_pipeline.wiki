@@ -52,7 +52,7 @@ This page describes the directory structure of `results/`, which is created auto
 
 # `results/repeatmasker/`
 
-- **dfam**: Modified [Dfam](https://www.dfam.org/) libraries for [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
+- **dfam**: Modified [Dfam](https://www.dfam.org/) libraries.
 - **library**: Concatenated library of [Dfam](https://www.dfam.org/) and [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler) for [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
 
 # `results/repeatmodeler/`
