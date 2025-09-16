@@ -2,7 +2,7 @@ This page describes the directory structure of `results/`, which is created auto
 
 # `results/braker3/`
 
-This directory contains the results of [BRAKER3](https://github.com/Gaius-Augustus/BRAKER) on the genome assembly masked by [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
+This directory contains the results of [BRAKER3](https://github.com/Gaius-Augustus/BRAKER) on the genome assembly soft-masked by [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
 
 # `results/downloads/`
 
