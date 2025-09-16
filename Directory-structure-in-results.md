@@ -66,7 +66,7 @@ This directory contains protein sequences derived from the longest CDS annotatio
 
 # `results/repeatmasker/`
 
-This directory contains the results of [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker) on the genome assembly curated by [NCBI FCS](https://github.com/ncbi/fcs), along with the input library derived from [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler) and [Dfam](https://www.dfam.org/).
+This directory contains the results of [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker) on the genome assembly curated by [NCBI FCS](https://github.com/ncbi/fcs), along with the input library derived from [Dfam](https://www.dfam.org/) and [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler).
 
 - **dfam**: Modified [Dfam](https://www.dfam.org/) libraries.
 - **library**: Concatenated library of [Dfam](https://www.dfam.org/) and [RepeatModeler](https://github.com/Dfam-consortium/RepeatModeler) for [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
