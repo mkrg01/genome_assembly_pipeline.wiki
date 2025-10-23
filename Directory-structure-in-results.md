@@ -11,6 +11,7 @@ This directory contains the original database and scripts downloaded from extern
 - **busco_downloads**: [BUSCO](https://busco.ezlab.org/) lineage datasets.
 - **dfam**: [Dfam](https://www.dfam.org/) libraries for [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
 - **fcs**: [NCBI FCS-GX](https://github.com/ncbi/fcs-gx) contamination screening database together with the [FCS](https://github.com/ncbi/fcs) toolkit.
+- **oatkdb**: [Oatk HMM profile database](https://github.com/c-zhou/OatkDB).
 - **orthodb**: [OrthoDB protein sets for BRAKER3](https://bioinf.uni-greifswald.de/bioinf/partitioned_odb12/).
 - **tidk**: A telomeric repeat database obtained using `tidk build` ([tidk](https://github.com/tolkit/telomeric-identifier)).
 
