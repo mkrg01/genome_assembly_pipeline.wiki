@@ -4,6 +4,10 @@ This page describes the directory structure of `results/`, which is created auto
 
 This directory contains the results of [BRAKER3](https://github.com/Gaius-Augustus/BRAKER) on the genome assembly soft-masked by [RepeatMasker](https://github.com/Dfam-consortium/RepeatMasker).
 
+# `results/circos_plot/`
+
+This directory contains a Circos plot visualizing the long contigs (located in `results/fcs/assembly_long_contigs`), generated using [pyCirclize](https://github.com/moshi4/pyCirclize).
+
 # `results/downloads/`
 
 This directory contains the original database and scripts downloaded from external sources.
